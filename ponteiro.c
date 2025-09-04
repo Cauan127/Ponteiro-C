@@ -2,7 +2,6 @@
 #include <stdlib.h>
 #include <string.h>
 
-//Node: struct que vai receber o dado e o proximo dado.
 typedef struct Pessoa{
 
 char nome[50];
